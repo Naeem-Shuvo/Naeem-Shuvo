@@ -99,9 +99,10 @@
 | [Naeem-Shuvo/SAROTHI-SHEBA](https://github.com/Naeem-Shuvo/SAROTHI-SHEBA) | — | JavaScript | 2 | 4 | 27 | 🏠 Personal |
 | [Naeem-Shuvo/BUET-UG-ACADEMIC](https://github.com/Naeem-Shuvo/BUET-UG-ACADEMIC) | — | Java | 0 | 0 | 35 | 🏠 Personal |
 | [Naeem-Shuvo/kLudge](https://github.com/Naeem-Shuvo/kLudge) | kothin project | HTML | 0 | 1 | 6 | 🏠 Personal |
+| [Naeem-Shuvo/LEARNING-LaTeX](https://github.com/Naeem-Shuvo/LEARNING-LaTeX) | academic sessional course for 2-2 | TeX | 0 | 0 | 4 | 🏠 Personal |
 | [Naeem-Shuvo/ICT_Fest_Hackathon_Preliminary](https://github.com/Naeem-Shuvo/ICT_Fest_Hackathon_Preliminary) | — | Python | 0 | 0 | 2 | 🏠 Personal |
 
-*Last updated: 2026-12-13 (auto-refreshes daily via GitHub Actions)*
+*Last updated: 2026-12-14 (auto-refreshes daily via GitHub Actions)*
 
 <!-- CONTRIBUTIONS:END -->
 
